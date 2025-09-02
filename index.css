@@ -1,0 +1,42 @@
+body { 
+  color: white;
+  background-color: hsl(190, 77%, 55%);
+  font-family: Arial, sans-serif;
+}
+
+ul {
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    align-items: center;
+    padding-inline-start: 20%;
+    background-color: rgb(255, 255, 255); 
+    padding: 16px;
+    margin: 16px;  
+     border-radius: 10px;
+    border: 2px solid hwb(131 13% 14%);
+    box-shadow: 10px 10px 180px hsl(163, 84%, 35%);
+
+
+}
+
+a {
+    color: hsl(190, 77%, 55%);
+    text-decoration : none;  
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+
+}
+
+img {
+    width: 200px;
+    height: 200px;
+    border-radius: 150px;
+    margin: 10px;
+}
+nav a:hover {
+    color: hsl(163, 84%, 35%);
+    text-decoration: underline;
+}   
+
+
